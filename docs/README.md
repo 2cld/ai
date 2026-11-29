@@ -6,6 +6,7 @@
 - [open-webui-install.md](./open-webui-install)
 - [open-webui-ops.md](./open-webui-ops)
 - [research-ai.md](./research-ai)
+- [portal-hack](./portal-hack.md)
 
 ## wip
 - https://github.com/run-llama/llama_parse
