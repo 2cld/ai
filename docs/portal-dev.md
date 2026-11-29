@@ -1,0 +1,8 @@
+# Meta Portal
+
+- https://www.youtube.com/watch?v=_kUAKkoD9uk
+- https://openportal.cc/
+- https://github.com/starbrightlab/immortal
+- https://github.com/thefloppytaco/portal-calendar
+- https://github.com/compscirunner/portal-iss-tracker
+- https://www.reddit.com/r/FacebookPortal/
