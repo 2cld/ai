@@ -12,6 +12,8 @@
 - canceled copilot Pro+ on Nov 9, 2026 ho-wip https://github.com/settings/billing/licensing
 - According to [refund](https://learn.microsoft.com/en-us/answers/questions/5930106/refund-on-copilot) I should get a pro-rated refund if canceled within 14 days. That was 6 days!
 - Will check to see if they refunded
+- Submit another refund ticket... https://help.github.com/ticket/personal/0/5101393
+- Filed ticket with Priceline too... https://www.barclaycardus.com/servicing/caseTracker#/disputeStatus
 
 ## new
 - Adobe ai replacement https://getartcraft.com
