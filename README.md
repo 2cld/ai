@@ -27,6 +27,9 @@
   - [overall review youtube](https://youtu.be/qNzlytUdB_Q)
 - [portal-dev](./docs/portal-dev)
 
+## Review of local ai
+- [Weights and - youtube](https://www.youtube.com/@WeightsNWonders/videos)
+
 ## nvidia
 - Share it on X or Instagram tag @NVIDIAGeForce
 - Nvidia cloud gaming service https://www.nvidia.com/en-us/geforce-now/
