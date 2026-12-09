@@ -1,4 +1,7 @@
 [edit](https://github.com/2cld/ai/edit/main/README.md)
+
+- [claude code - explained by creator](https://x.com/RahulTechX/status/2130193304969208148?a=aHig2JIlnGarE1QRF20&s=20)
+
 # ai
 2cld ai notes
 
