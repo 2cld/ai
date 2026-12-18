@@ -1,5 +1,12 @@
 [edit](https://github.com/2cld/ai/edit/main/README.md)
 
+| Portal | u | project | 
+|---|---|---|
+| pi | ct@cat9fin | Account |
+| kiro-cli | ct@cat9fin | Account |
+| agy | cat@hwpc | Account |
+| vscode | ct@cat9fin | Account |
+
 - [claude code - explained by creator](https://x.com/RahulTechX/status/2130193304969208148?a=aHig2JIlnGarE1QRF20&s=20)
 - [Dell 128GB](https://www.ebay.com/itm/206753605969)
 - [openset-llm](https://github.com/opensetlabs/openset-llm) AVX-512-capable
