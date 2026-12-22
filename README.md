@@ -1,5 +1,7 @@
 [edit](https://github.com/2cld/ai/edit/main/README.md)
 
+- https://github.com/fosrl/pangolin
+
 | Portal | u | project | 
 |---|---|---|
 | pi | ct@cat9fin | Account |
