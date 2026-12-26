@@ -1,6 +1,8 @@
 [edit](https://github.com/2cld/ai/edit/main/README.md)
 
 - https://github.com/fosrl/pangolin
+- https://github.com/dolthub/dolt
+- https://fireworks.ai/
 
 | Portal | u | project | 
 |---|---|---|
